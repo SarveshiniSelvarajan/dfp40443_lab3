@@ -12,4 +12,3 @@
 <body>
 
 <main class="container py-5" style="max-width: 480px">
-    
